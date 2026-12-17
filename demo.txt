@@ -14,3 +14,4 @@ Technologies:
 2. Django
 
 This project will help students organize their daily study activities and track academic performance.
+Feature: Students can organize subjects and maintain a daily study schedule.
