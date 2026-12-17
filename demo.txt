@@ -1,0 +1,14 @@
+SMART STUDENT STUDY PLANNER
+AND ACADEMIC PERFORMANCE TRACKER
+
+Project Description:
+
+This project aims to help students organize
+their study schedules and monitor academic
+performance.
+
+Project Status: Demo Version
+
+Technologies:
+1. Python
+2. Django
