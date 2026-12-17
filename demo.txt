@@ -12,3 +12,5 @@ Project Status: Demo Version
 Technologies:
 1. Python
 2. Django
+
+This project will help students organize their daily study activities and track academic performance.
